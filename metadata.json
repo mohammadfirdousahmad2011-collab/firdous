@@ -1,0 +1,5 @@
+{
+  "name": "Copy of PC AI engine",
+  "description": "An AI-powered personal assistant for your PC that simulates monitoring for virus alerts and important application deletions, while providing a helpful chat interface.",
+  "requestFramePermissions": []
+}
